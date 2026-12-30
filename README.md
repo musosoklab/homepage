@@ -25,6 +25,10 @@ GitHub Pages에 올리는 정적 사이트입니다. 서버와 데이터베이�
    powershell -ExecutionPolicy Bypass -File tools/serve.ps1
    ```
 
+## 포트폴리오 본문 형식
+
+본문(`content/portfolio/글번호.html`)은 문단마다 `<p>`를 씁니다. 행사, 일시, 장소, 주최 같은 정보는 한 줄에 하나씩 `<p>■ 이름 : 내용</p>`으로, 소제목은 `<h3>`으로 적습니다.
+
 ## 포트폴리오 사진 넣기
 
 글에 쓰는 사진은 `docs/assets/images/photos/글번호/`에 있습니다. 한 장마다 큰 사진(`001.jpg`, 긴 변 1400px)과 목록용 작은 사진(`001-s.jpg`, 높이 480px)이 한 쌍입니다.

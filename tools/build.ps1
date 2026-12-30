@@ -142,7 +142,9 @@ for ($n = 0; $n -lt $items.Count; $n++) {
   $prev = if ($n + 1 -lt $items.Count) { "<a href=`"../$([uri]::EscapeDataString($items[$n + 1].slug))/`" rel=`"prev`">$arrowL Previous</a>" } else { '<span></span>' }
   $next = if ($n -gt 0) { "<a href=`"../$([uri]::EscapeDataString($items[$n - 1].slug))/`" rel=`"next`">Next $arrowR</a>" } else { '<span></span>' }
   $nav = "<nav class=`"project-nav`" aria-label=`"Portfolio`"><div>$prev</div><a class=`"all`" href=`"../`" aria-label=`"All portfolio items`">$gridIcon</a><div>$next</div></nav>"
-  $plain = Get-PlainText $i.body
+  # Page description: the sentences, without the info lines that start with a square
+  $plain = Get-PlainText ([regex]::Replace($i.body, "<p>$([char]0x25A0).*?</p>", ''))
+  if (!$plain) { $plain = (Get-PlainText $i.body) -replace "^$([char]0x25A0) Role : ", '' }
   $desc = if ($plain.Length -gt 150) { $plain.Substring(0, 150) } else { $plain }
   $og = if ($i.image) { $i.image.src } else { '' }
   Write-Page "portfolio/$($i.slug)/" $i.title "<article class=`"container project $($i.layout)`">`n$body`n$nav`n</article>" 'portfolio' $desc $og
