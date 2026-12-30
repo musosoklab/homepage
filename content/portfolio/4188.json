@@ -152,6 +152,18 @@
                                            "thumb":  "photos/4188/020-s.jpg",
                                            "width":  988,
                                            "height":  1400
+                                       },
+                                       {
+                                           "src":  "photos/4188/p001.jpg",
+                                           "thumb":  "photos/4188/p001-s.jpg",
+                                           "width":  1261,
+                                           "height":  1750
+                                       },
+                                       {
+                                           "src":  "photos/4188/p002.jpg",
+                                           "thumb":  "photos/4188/p002-s.jpg",
+                                           "width":  1261,
+                                           "height":  1750
                                        }
                                    ]
                     }

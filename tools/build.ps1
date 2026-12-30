@@ -114,7 +114,10 @@ function Get-GalleryHtml($i) {
       'photos' {
         $o.Add("<div class=`"photos`">" + ((@($g.images) | ForEach-Object {
           $ratio = ([double]$_.width / [double]$_.height).ToString('0.###', [Globalization.CultureInfo]::InvariantCulture)
-          "<button type=`"button`" class=`"zoom`" style=`"--r:$ratio`" data-full=`"{{root}}assets/images/$($_.src)`"><img src=`"{{root}}assets/images/$($_.thumb)`" alt=`"$(ConvertTo-Safe $i.title)`" loading=`"lazy`"></button>"
+          # Small file for small screens, large file where the photo is shown bigger
+          $small = [int]($_.width * [Math]::Min([double]1, [Math]::Min([double](480 / $_.height), [double](1000 / $_.width))))
+          $set = if ($_.src -like '*.gif' -or $small -ge $_.width) { '' } else { " srcset=`"{{root}}assets/images/$($_.thumb) ${small}w, {{root}}assets/images/$($_.src) $($_.width)w`" sizes=`"(min-width: 992px) 665px, 100vw`"" }
+          "<button type=`"button`" class=`"zoom`" style=`"--r:$ratio`" data-full=`"{{root}}assets/images/$($_.src)`"><img src=`"{{root}}assets/images/$($_.thumb)`"$set alt=`"$(ConvertTo-Safe $i.title)`" loading=`"lazy`"></button>"
         }) -join "`n") + '</div>')
       }
       'file' { $o.Add("<video class=`"video`" controls muted playsinline preload=`"metadata`" src=`"{{root}}assets/images/$($g.src)`"></video>") }
