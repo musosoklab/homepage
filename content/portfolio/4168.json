@@ -1,0 +1,30 @@
+{
+    "id":  4168,
+    "slug":  "check-in-yeonhui",
+    "title":  "CHECK-IN 연희동",
+    "subtitle":  "",
+    "date":  "2019-03-08T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4168-thumb.png",
+                  "width":  546,
+                  "height":  668
+              },
+    "image":  {
+                  "src":  "portfolio/4168.png",
+                  "width":  546,
+                  "height":  668
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

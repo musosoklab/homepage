@@ -1,0 +1,32 @@
+{
+    "id":  4142,
+    "slug":  "project-space-00yeonhui",
+    "title":  "○○연희 프로젝트",
+    "subtitle":  "○○연희 프로젝트",
+    "date":  "2013-03-03T00:00:00",
+    "categories":  [
+                       "public-art",
+                       "exhibition",
+                       "local"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4142-thumb.jpg",
+                  "width":  655,
+                  "height":  491
+              },
+    "image":  {
+                  "src":  "portfolio/4142.jpg",
+                  "width":  860,
+                  "height":  645
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

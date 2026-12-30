@@ -1,0 +1,62 @@
+{
+    "id":  4531,
+    "slug":  "modular-moving-wall",
+    "title":  "Modular Moving Wall",
+    "subtitle":  "",
+    "date":  "2023-07-25T14:47:33",
+    "categories":  [
+                       "object"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4531-thumb.jpg",
+                  "width":  655,
+                  "height":  873
+              },
+    "image":  {
+                  "src":  "portfolio/4531.jpg",
+                  "width":  1612,
+                  "height":  2149
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "slider",
+                        "images":  [
+                                       {
+                                           "src":  "portfolio/4531-01.jpg",
+                                           "width":  1440,
+                                           "height":  1439
+                                       },
+                                       {
+                                           "src":  "portfolio/4531-02.jpg",
+                                           "width":  1612,
+                                           "height":  2149
+                                       },
+                                       {
+                                           "src":  "portfolio/4531-03.jpg",
+                                           "width":  1612,
+                                           "height":  2149
+                                       },
+                                       {
+                                           "src":  "portfolio/4531-04.jpg",
+                                           "width":  1612,
+                                           "height":  1209
+                                       },
+                                       {
+                                           "src":  "portfolio/4531-05.jpg",
+                                           "width":  1612,
+                                           "height":  1075
+                                       },
+                                       {
+                                           "src":  "portfolio/4531-06.jpg",
+                                           "width":  1440,
+                                           "height":  1080
+                                       }
+                                   ]
+                    }
+                ]
+}

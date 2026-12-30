@@ -1,0 +1,33 @@
+{
+    "id":  4149,
+    "slug":  "yeonhuidongne-workshop",
+    "title":  "연희동네공작소",
+    "subtitle":  "yeonhuidongne workshop",
+    "date":  "2016-05-01T00:00:00",
+    "categories":  [
+                       "local"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4149-thumb.jpg",
+                  "width":  655,
+                  "height":  436
+              },
+    "image":  {
+                  "src":  "portfolio/4149.jpg",
+                  "width":  860,
+                  "height":  573
+              },
+    "links":  [
+                  {
+                      "url":  "https://www.facebook.com/yhgongjakso",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

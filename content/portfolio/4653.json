@@ -1,0 +1,30 @@
+{
+    "id":  4653,
+    "slug":  "the-glow-뮤직-페스티벌",
+    "title":  "The Glow 뮤직 페스티벌",
+    "subtitle":  "",
+    "date":  "2026-02-06T15:06:55",
+    "categories":  [
+                       "space-design"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4653-thumb.jpg",
+                  "width":  655,
+                  "height":  409
+              },
+    "image":  {
+                  "src":  "portfolio/4653.jpg",
+                  "width":  1612,
+                  "height":  1008
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

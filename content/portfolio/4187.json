@@ -1,0 +1,34 @@
+{
+    "id":  4187,
+    "slug":  "2021-seodaemun_n",
+    "title":  "2021 #서대문엔",
+    "subtitle":  "2021 #seodaemun_N",
+    "date":  "2021-12-30T00:00:00",
+    "categories":  [
+                       "local"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4187-thumb.jpeg",
+                  "width":  655,
+                  "height":  873
+              },
+    "image":  {
+                  "src":  "portfolio/4187.jpeg",
+                  "width":  600,
+                  "height":  800
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/UmM5AfQR8jo"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

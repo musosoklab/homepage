@@ -1,0 +1,22 @@
+{
+  "name": "무소속연구소",
+  "siteUrl": "https://musosoklab.com",
+  "description": "무소속연구소는 문화, 예술에 바탕을 두고 있는 다양한 분야의 구성원들로 이루어진 공동체입니다.",
+  "categories": [
+    { "slug": "space-design", "name": "공간 디자인 Space Design" },
+    { "slug": "public-art", "name": "공공미술 Public Art" },
+    { "slug": "study", "name": "연구 Study" },
+    { "slug": "art-education", "name": "예술교육 Art Education" },
+    { "slug": "object", "name": "오브젝트 Object" },
+    { "slug": "exhibition", "name": "전시 Exhibition" },
+    { "slug": "local", "name": "지역문화 Local" }
+  ],
+  "instagram": [
+    { "url": "https://www.instagram.com/p/DVPvxbhiTRM/", "image": "now/1.jpg", "alt": "지속가능한 축제 생태계 포럼" },
+    { "url": "https://www.instagram.com/p/DS6VNy_igo7/", "image": "now/2.jpg", "alt": "무소속연구소 새해인사" },
+    { "url": "https://www.instagram.com/p/DS1JkeMAaC9/", "image": "now/3.jpg", "alt": "The Glow Music Festival" },
+    { "url": "https://www.instagram.com/p/DSt1ZS1lfMQ/", "image": "now/4.jpg", "alt": "2025년 무소속연구소를 돌아보며" },
+    { "url": "https://www.instagram.com/p/DSrQQwqij4v/", "image": "now/5.jpg", "alt": "2025년 무소속연구소를 돌아보며" },
+    { "url": "https://www.instagram.com/p/DSoq_4xDVMY/", "image": "now/6.jpg", "alt": "2025년 무소속연구소를 돌아보며" }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+    "id":  4714,
+    "slug":  "galaxy-craft-2026-갤럭시-로봇파크",
+    "title":  "Galaxy Craft 2026 @갤럭시 로봇파크",
+    "subtitle":  "",
+    "date":  "2026-12-13T14:45:43",
+    "categories":  [
+                       "public-art",
+                       "exhibition"
+                   ],
+    "layout":  "text-left",
+    "listed":  false,
+    "thumb":  null,
+    "image":  null,
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

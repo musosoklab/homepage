@@ -1,0 +1,33 @@
+{
+    "id":  4162,
+    "slug":  "gongxi-gongxi-another-floor",
+    "title":  "《꽁시꽁시 : 이층(異層)》展",
+    "subtitle":  "Gongxi Gongxi : Another Floor",
+    "date":  "2018-01-27T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4162-thumb.jpg",
+                  "width":  655,
+                  "height":  1156
+              },
+    "image":  {
+                  "src":  "portfolio/4162.jpg",
+                  "width":  870,
+                  "height":  1536
+              },
+    "links":  [
+                  {
+                      "url":  "https://neolook.com/archives/20180127b",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

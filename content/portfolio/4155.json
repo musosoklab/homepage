@@ -1,0 +1,33 @@
+{
+    "id":  4155,
+    "slug":  "gongxi-gongxi-2017",
+    "title":  "꽁시꽁시 : 친구의 힘(朋友的力量) 展",
+    "subtitle":  "Gongxi Gongxi 2017",
+    "date":  "2017-01-17T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4155-thumb.jpg",
+                  "width":  655,
+                  "height":  983
+              },
+    "image":  {
+                  "src":  "portfolio/4155.jpg",
+                  "width":  860,
+                  "height":  1290
+              },
+    "links":  [
+                  {
+                      "url":  "https://neolook.com/archives/20170117a",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

@@ -1,0 +1,30 @@
+{
+    "id":  4485,
+    "slug":  "beyond-the-ridge",
+    "title":  "Beyond the Ridge 한국의 산악인 36인 인물사진전",
+    "subtitle":  "",
+    "date":  "2023-02-16T15:25:39",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4485-thumb.png",
+                  "width":  655,
+                  "height":  655
+              },
+    "image":  {
+                  "src":  "portfolio/4485.jpg",
+                  "width":  1612,
+                  "height":  1612
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

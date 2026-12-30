@@ -1,0 +1,33 @@
+{
+    "id":  4151,
+    "slug":  "failure-farmer",
+    "title":  "실패하는 농부",
+    "subtitle":  "Failure Farmer",
+    "date":  "2017-05-23T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4151-thumb.jpg",
+                  "width":  655,
+                  "height":  873
+              },
+    "image":  {
+                  "src":  "portfolio/4151.jpg",
+                  "width":  600,
+                  "height":  800
+              },
+    "links":  [
+                  {
+                      "url":  "http://cr-collective.co.kr/?p=1106",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

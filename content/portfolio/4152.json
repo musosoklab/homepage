@@ -1,0 +1,44 @@
+{
+    "id":  4152,
+    "slug":  "jam-farm-sale",
+    "title":  "잠깐만팜 프로젝트",
+    "subtitle":  "jam.farm.sale",
+    "date":  "2017-03-01T00:00:00",
+    "categories":  [
+                       "public-art",
+                       "study",
+                       "exhibition",
+                       "local"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4152-thumb.jpg",
+                  "width":  655,
+                  "height":  491
+              },
+    "image":  {
+                  "src":  "portfolio/4152.jpg",
+                  "width":  600,
+                  "height":  450
+              },
+    "links":  [
+                  {
+                      "url":  "https://issuu.com/leesanghyung/docs/_5b_e1_84_8c_e1_85_a1_e1_86_b7_e1_8",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/1lkGdGmI8Dw"
+                    },
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/lnzSKVJbhVw"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

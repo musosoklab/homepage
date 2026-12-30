@@ -1,0 +1,33 @@
+{
+    "id":  4645,
+    "slug":  "기프트하우스-plan-bee",
+    "title":  "기프트하우스 PLAN BEE",
+    "subtitle":  "",
+    "date":  "2025-12-30T18:44:01",
+    "categories":  [
+                       "space-design",
+                       "public-art",
+                       "art-education",
+                       "exhibition"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4645-thumb.jpg",
+                  "width":  655,
+                  "height":  437
+              },
+    "image":  {
+                  "src":  "portfolio/4645.jpg",
+                  "width":  1612,
+                  "height":  1077
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

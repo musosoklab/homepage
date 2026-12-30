@@ -1,0 +1,31 @@
+{
+    "id":  4570,
+    "slug":  "일시정주一時定住-_-blake-lim의-사회적-고향-탐험기",
+    "title":  "일시정주[一時定住] _ Blake Lim의 사회적 고향 탐험기",
+    "subtitle":  "",
+    "date":  "2024-03-10T21:17:03",
+    "categories":  [
+                       "exhibition",
+                       "local"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4570-thumb.jpg",
+                  "width":  655,
+                  "height":  983
+              },
+    "image":  {
+                  "src":  "portfolio/4570.jpg",
+                  "width":  1612,
+                  "height":  2418
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

@@ -1,0 +1,32 @@
+{
+    "id":  4516,
+    "slug":  "2023-bac-속초아트페어",
+    "title":  "2023 bac 속초아트페어",
+    "subtitle":  "",
+    "date":  "2023-07-20T15:40:53",
+    "categories":  [
+                       "space-design",
+                       "exhibition",
+                       "local"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4516-thumb.jpeg",
+                  "width":  655,
+                  "height":  491
+              },
+    "image":  {
+                  "src":  "portfolio/4516.jpeg",
+                  "width":  1612,
+                  "height":  1209
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

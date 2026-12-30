@@ -1,0 +1,30 @@
+{
+    "id":  4174,
+    "slug":  "hmg-global-partnership-center",
+    "title":  "현대자동차그룹 글로벌상생협력센터 상생홀",
+    "subtitle":  "HMG Global Partnership Center",
+    "date":  "2019-11-01T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "wide",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4174-thumb.jpeg",
+                  "width":  655,
+                  "height":  436
+              },
+    "image":  {
+                  "src":  "portfolio/4174.jpeg",
+                  "width":  1612,
+                  "height":  1072
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

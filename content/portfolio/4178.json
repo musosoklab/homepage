@@ -1,0 +1,34 @@
+{
+    "id":  4178,
+    "slug":  "the-5th-ulju-mountain-film-festival-drive-in-umff",
+    "title":  "제5회 울주세계산악영화제 “DRIVE-IN UMFF”",
+    "subtitle":  "The 5th Ulju Mountain Film Festival \"DRIVE-IN UMFF\"",
+    "date":  "2020-10-23T00:00:00",
+    "categories":  [
+                       "space-design"
+                   ],
+    "layout":  "wide",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4178-thumb.jpg",
+                  "width":  655,
+                  "height":  437
+              },
+    "image":  {
+                  "src":  "portfolio/4178.jpg",
+                  "width":  1024,
+                  "height":  683
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/23PNWNBfnQ8"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

@@ -1,0 +1,43 @@
+{
+    "id":  4147,
+    "slug":  "take-urban-in-72hour-project",
+    "title":  "72시간 도시생생프로젝트 가티느티",
+    "subtitle":  "take urban in 72hour project",
+    "date":  "2016-07-14T00:00:00",
+    "categories":  [
+                       "space-design",
+                       "public-art",
+                       "local"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4147-thumb.jpg",
+                  "width":  655,
+                  "height":  983
+              },
+    "image":  {
+                  "src":  "portfolio/4147.jpg",
+                  "width":  600,
+                  "height":  900
+              },
+    "links":  [
+                  {
+                      "url":  "https://m.blog.naver.com/purmi001/220799049012",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/ZezlmJ51l4E"
+                    },
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/mhJuCXZu3PA"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

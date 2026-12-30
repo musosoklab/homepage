@@ -1,0 +1,34 @@
+{
+    "id":  4698,
+    "slug":  "2026-bac-art-fair-홍대아트앤디자인밸리",
+    "title":  "2026 bac. Art Fair  홍대아트앤디자인밸리",
+    "subtitle":  "",
+    "date":  "2026-12-12T17:00:00",
+    "categories":  [
+                       "space-design",
+                       "public-art",
+                       "art-education",
+                       "exhibition",
+                       "local"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4698-thumb.jpg",
+                  "width":  655,
+                  "height":  437
+              },
+    "image":  {
+                  "src":  "portfolio/4698.jpg",
+                  "width":  1612,
+                  "height":  1075
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

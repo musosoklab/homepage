@@ -1,0 +1,30 @@
+{
+    "id":  4146,
+    "slug":  "where-have-you-been",
+    "title":  "어디갔다 이제왔어?!",
+    "subtitle":  "Where Have You Been?!",
+    "date":  "2015-05-23T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4146-thumb.gif",
+                  "width":  655,
+                  "height":  932
+              },
+    "image":  {
+                  "src":  "portfolio/4146.gif",
+                  "width":  1612,
+                  "height":  2294
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

@@ -1,0 +1,33 @@
+{
+    "id":  4140,
+    "slug":  "musosok-night-school",
+    "title":  "무소속연구소 야학",
+    "subtitle":  "Musosok Night School",
+    "date":  "2012-02-01T00:00:00",
+    "categories":  [
+                       "study"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4140-thumb.jpg",
+                  "width":  655,
+                  "height":  491
+              },
+    "image":  {
+                  "src":  "portfolio/4140.jpg",
+                  "width":  800,
+                  "height":  600
+              },
+    "links":  [
+                  {
+                      "url":  "https://www.facebook.com/musosoklab/posts/282071745245561/",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

@@ -1,0 +1,30 @@
+{
+    "id":  4141,
+    "slug":  "journey-to-the-craftmanship",
+    "title":  "빛나는 장인 정신으로의 여행",
+    "subtitle":  "Journey to the craftmanship",
+    "date":  "2013-12-19T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4141-thumb.png",
+                  "width":  655,
+                  "height":  926
+              },
+    "image":  {
+                  "src":  "portfolio/4141.png",
+                  "width":  685,
+                  "height":  968
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

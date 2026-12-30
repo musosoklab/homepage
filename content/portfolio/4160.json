@@ -1,0 +1,33 @@
+{
+    "id":  4160,
+    "slug":  "seongsu-shopping-center",
+    "title":  "성수쇼핑센터",
+    "subtitle":  "",
+    "date":  "2018-08-01T00:00:00",
+    "categories":  [
+                       "space-design"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4160-thumb.jpeg",
+                  "width":  655,
+                  "height":  655
+              },
+    "image":  {
+                  "src":  "portfolio/4160.jpeg",
+                  "width":  600,
+                  "height":  600
+              },
+    "links":  [
+                  {
+                      "url":  "https://blog.naver.com/ssscmarket/221987288902",
+                      "label":  "성수쇼핑센터 BLOG"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

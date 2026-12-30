@@ -1,0 +1,48 @@
+{
+    "id":  4143,
+    "slug":  "yusuam-bus-station",
+    "title":  "유수암버스차부",
+    "subtitle":  "Yusuam bus station",
+    "date":  "2014-05-01T00:00:00",
+    "categories":  [
+                       "public-art",
+                       "art-education",
+                       "exhibition",
+                       "local"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4143-thumb.jpg",
+                  "width":  655,
+                  "height":  437
+              },
+    "image":  {
+                  "src":  "portfolio/4143.jpg",
+                  "width":  1024,
+                  "height":  683
+              },
+    "links":  [
+                  {
+                      "url":  "https://www.facebook.com/yusuamsquare/",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/324PJ96raLQ"
+                    },
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/07jk9V6C9d4"
+                    },
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/gUQfQT4OQ9U"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

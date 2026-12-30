@@ -1,0 +1,30 @@
+{
+    "id":  4182,
+    "slug":  "scaffold-safety-net",
+    "title":  "Scaffold \u0026 Safety Net",
+    "subtitle":  "",
+    "date":  "2022-05-17T04:50:41",
+    "categories":  [
+                       "object"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4182-thumb.jpg",
+                  "width":  655,
+                  "height":  491
+              },
+    "image":  {
+                  "src":  "portfolio/4182.jpg",
+                  "width":  600,
+                  "height":  450
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

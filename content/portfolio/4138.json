@@ -1,0 +1,34 @@
+{
+    "id":  4138,
+    "slug":  "the-design-in-the-age-of-creative-seoul",
+    "title":  "디자인올림픽에는 금메달이 없다",
+    "subtitle":  "The Design in the Age of Creative Seoul",
+    "date":  "2010-06-02T00:00:00",
+    "categories":  [
+                       "public-art",
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4138-thumb.jpg",
+                  "width":  558,
+                  "height":  419
+              },
+    "image":  {
+                  "src":  "portfolio/4138.jpg",
+                  "width":  600,
+                  "height":  450
+              },
+    "links":  [
+                  {
+                      "url":  "https://www.jungle.co.kr/magazine/9606",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

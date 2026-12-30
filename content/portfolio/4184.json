@@ -1,0 +1,30 @@
+{
+    "id":  4184,
+    "slug":  "modular-exhibition-furniture",
+    "title":  "Modular Exhibition Furniture",
+    "subtitle":  "",
+    "date":  "2022-05-17T04:50:41",
+    "categories":  [
+                       "object"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4184-thumb.jpg",
+                  "width":  655,
+                  "height":  491
+              },
+    "image":  {
+                  "src":  "portfolio/4184.jpg",
+                  "width":  800,
+                  "height":  600
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

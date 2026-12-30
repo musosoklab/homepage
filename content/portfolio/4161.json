@@ -1,0 +1,37 @@
+{
+    "id":  4161,
+    "slug":  "sfac-social-art-project-2018",
+    "title":  "서울을 바꾸는 예술-소셜인사이트",
+    "subtitle":  "SFAC social art project 2018",
+    "date":  "2018-05-16T00:00:00",
+    "categories":  [
+                       "art-education"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4161-thumb.jpg",
+                  "width":  655,
+                  "height":  913
+              },
+    "image":  {
+                  "src":  "portfolio/4161.jpg",
+                  "width":  600,
+                  "height":  837
+              },
+    "links":  [
+                  {
+                      "url":  "https://m.blog.naver.com/i_sfac/221334752172",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/SPriMNAalnk"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

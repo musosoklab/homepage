@@ -1,0 +1,32 @@
+{
+    "id":  4491,
+    "slug":  "2022-bac",
+    "title":  "2022 bac 속초아트페어",
+    "subtitle":  "",
+    "date":  "2023-02-16T16:55:55",
+    "categories":  [
+                       "space-design",
+                       "exhibition",
+                       "local"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4491-thumb.jpg",
+                  "width":  655,
+                  "height":  369
+              },
+    "image":  {
+                  "src":  "portfolio/4491.jpg",
+                  "width":  1612,
+                  "height":  908
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

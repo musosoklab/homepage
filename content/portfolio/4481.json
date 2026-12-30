@@ -1,0 +1,31 @@
+{
+    "id":  4481,
+    "slug":  "goout-stanley",
+    "title":  "2022 GO OUT CAMP  – STANLEY",
+    "subtitle":  "",
+    "date":  "2023-02-16T15:04:14",
+    "categories":  [
+                       "space-design",
+                       "object"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4481-thumb.jpg",
+                  "width":  655,
+                  "height":  491
+              },
+    "image":  {
+                  "src":  "portfolio/4481.jpg",
+                  "width":  800,
+                  "height":  600
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

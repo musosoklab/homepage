@@ -1,0 +1,33 @@
+{
+    "id":  4626,
+    "slug":  "2025-bac-속초아트페어",
+    "title":  "2025 bac 속초아트페어",
+    "subtitle":  "",
+    "date":  "2025-09-04T18:52:19",
+    "categories":  [
+                       "space-design",
+                       "public-art",
+                       "exhibition",
+                       "local"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4626-thumb.jpg",
+                  "width":  655,
+                  "height":  437
+              },
+    "image":  {
+                  "src":  "portfolio/4626.jpg",
+                  "width":  1612,
+                  "height":  1075
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

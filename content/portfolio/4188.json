@@ -1,0 +1,37 @@
+{
+    "id":  4188,
+    "slug":  "connect-to-community-local-art-education-3",
+    "title":  "2021 다음을 위한 닿음",
+    "subtitle":  "Connect to Community : local art education 2021",
+    "date":  "2021-12-30T00:00:00",
+    "categories":  [
+                       "art-education"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4188-thumb.png",
+                  "width":  655,
+                  "height":  655
+              },
+    "image":  {
+                  "src":  "portfolio/4188.jpg",
+                  "width":  1612,
+                  "height":  1612
+              },
+    "links":  [
+                  {
+                      "url":  "https://issuu.com/leesanghyung/docs/_2021_web",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/ER2aXgKN3_4"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

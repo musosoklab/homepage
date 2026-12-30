@@ -1,0 +1,35 @@
+{
+    "id":  4158,
+    "slug":  "genyomeproject-2018-the-companion-art-manifesto",
+    "title":  "2018 반려예술선언",
+    "subtitle":  "Genyomeproject 2018 : the companion art manifesto",
+    "date":  "2018-05-01T00:00:00",
+    "categories":  [
+                       "study",
+                       "local"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4158-thumb.png",
+                  "width":  655,
+                  "height":  916
+              },
+    "image":  {
+                  "src":  "portfolio/4158.png",
+                  "width":  600,
+                  "height":  839
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://www.youtube.com/watch?v=JQoqYDrOYzg"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

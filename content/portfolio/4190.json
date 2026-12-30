@@ -1,0 +1,33 @@
+{
+    "id":  4190,
+    "slug":  "seodaemun-culture-art-planning-school-2021",
+    "title":  "2021 밀레니얼 공작소",
+    "subtitle":  "Seodaemun Culture \u0026 Art Planning School 2021",
+    "date":  "2021-10-30T00:00:00",
+    "categories":  [
+                       "art-education"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4190-thumb.jpg",
+                  "width":  655,
+                  "height":  926
+              },
+    "image":  {
+                  "src":  "portfolio/4190.jpg",
+                  "width":  600,
+                  "height":  848
+              },
+    "links":  [
+                  {
+                      "url":  "https://blog.naver.com/sdmstory/222312227398",
+                      "label":  "자세히 보기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

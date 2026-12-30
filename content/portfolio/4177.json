@@ -1,0 +1,38 @@
+{
+    "id":  4177,
+    "slug":  "seodaemun-culture-art-planning-school-2020",
+    "title":  "2020 서대문구 실무형 문화예술기획학교 문화기획과정",
+    "subtitle":  "Seodaemun Culture \u0026 Art Planning School 2020",
+    "date":  "2020-10-08T00:00:00",
+    "categories":  [
+                       "art-education"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4177-thumb.jpg",
+                  "width":  655,
+                  "height":  927
+              },
+    "image":  {
+                  "src":  "portfolio/4177.jpg",
+                  "width":  1612,
+                  "height":  2280
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://www.youtube.com/watch?v=kVhpvWmaG9w"
+                    },
+                    {
+                        "type":  "video",
+                        "url":  "https://www.youtube.com/watch?v=tspkHCJ_RKc"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

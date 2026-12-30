@@ -1,0 +1,37 @@
+{
+    "id":  4148,
+    "slug":  "a-flaneurs-walk-in-seoul",
+    "title":  "만보객의 서울유랑",
+    "subtitle":  "A Flâneur\u0027s Walk in Seoul",
+    "date":  "2016-08-04T00:00:00",
+    "categories":  [
+                       "public-art"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4148-thumb.jpg",
+                  "width":  500,
+                  "height":  648
+              },
+    "image":  {
+                  "src":  "portfolio/4148.jpg",
+                  "width":  500,
+                  "height":  648
+              },
+    "links":  [
+                  {
+                      "url":  "https://www.jungle.co.kr/magazine/24058",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/L3RcnJeUWow"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

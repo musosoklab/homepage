@@ -1,0 +1,38 @@
+{
+    "id":  4172,
+    "slug":  "2019-becoming-a-collector-yeonhui-art-fair",
+    "title":  "2019 Becoming a Collector 연희동 아트페어",
+    "subtitle":  "2019 Becoming a Collector : Yeonhui Art Fair",
+    "date":  "2019-10-11T00:00:00",
+    "categories":  [
+                       "space-design",
+                       "exhibition"
+                   ],
+    "layout":  "wide",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4172-thumb.jpg",
+                  "width":  655,
+                  "height":  436
+              },
+    "image":  {
+                  "src":  "portfolio/4172.jpg",
+                  "width":  1024,
+                  "height":  682
+              },
+    "links":  [
+                  {
+                      "url":  "http://bac.sale/2019/",
+                      "label":  "자세히 보기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/K6OIpaR2Lv4"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

@@ -1,0 +1,30 @@
+{
+    "id":  4179,
+    "slug":  "123-sabi-craft-village",
+    "title":  "123 사비 공예마을 규암",
+    "subtitle":  "123 sabi craft village",
+    "date":  "2020-12-03T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4179-thumb.jpeg",
+                  "width":  655,
+                  "height":  491
+              },
+    "image":  {
+                  "src":  "portfolio/4179.jpeg",
+                  "width":  600,
+                  "height":  450
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

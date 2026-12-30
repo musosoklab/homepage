@@ -1,0 +1,30 @@
+{
+    "id":  4656,
+    "slug":  "galaxy-craft",
+    "title":  "Galaxy Craft 2025 @IFC 갤럭시코퍼레이션 신사옥",
+    "subtitle":  "",
+    "date":  "2026-02-06T15:25:17",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4656-thumb.jpg",
+                  "width":  655,
+                  "height":  491
+              },
+    "image":  {
+                  "src":  "portfolio/4656.jpg",
+                  "width":  1612,
+                  "height":  1209
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

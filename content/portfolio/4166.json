@@ -1,0 +1,33 @@
+{
+    "id":  4166,
+    "slug":  "the-doe-s-guide-to-the-voluntary-missing",
+    "title":  "자발적 실종 안내서",
+    "subtitle":  "The Doe\u0027 s Guide to the voluntary missing",
+    "date":  "2018-12-01T00:00:00",
+    "categories":  [
+                       "study"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4166-thumb.jpg",
+                  "width":  655,
+                  "height":  655
+              },
+    "image":  {
+                  "src":  "portfolio/4166.jpg",
+                  "width":  600,
+                  "height":  600
+              },
+    "links":  [
+                  {
+                      "url":  "https://drive.google.com/file/d/1-qoSLVBiz3iMm-LaOpRRgtIe8QlrKZgv/view?usp=sharing",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

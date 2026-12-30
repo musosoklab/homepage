@@ -1,0 +1,30 @@
+{
+    "id":  4139,
+    "slug":  "becoming-a-collector",
+    "title":  "Becoming a Collector",
+    "subtitle":  "Becoming a Collector",
+    "date":  "2010-08-05T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4139-thumb.jpg",
+                  "width":  655,
+                  "height":  436
+              },
+    "image":  {
+                  "src":  "portfolio/4139.jpg",
+                  "width":  860,
+                  "height":  573
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

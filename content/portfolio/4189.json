@@ -1,0 +1,35 @@
+{
+    "id":  4189,
+    "slug":  "bac-buyeo-artfair-2021",
+    "title":  "2021 bac 부여아트페어",
+    "subtitle":  "bac Buyeo artfair 2021",
+    "date":  "2021-09-30T00:00:00",
+    "categories":  [
+                       "space-design",
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4189-thumb.jpg",
+                  "width":  655,
+                  "height":  437
+              },
+    "image":  {
+                  "src":  "portfolio/4189.jpg",
+                  "width":  1612,
+                  "height":  1075
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/DCuvCVBrQbU"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

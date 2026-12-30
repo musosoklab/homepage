@@ -1,0 +1,41 @@
+{
+    "id":  4173,
+    "slug":  "connect-to-community-local-art-education",
+    "title":  "2019 다음을 위한 닿음",
+    "subtitle":  "",
+    "date":  "2019-06-01T00:00:00",
+    "categories":  [
+                       "art-education"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4173-thumb.png",
+                  "width":  655,
+                  "height":  927
+              },
+    "image":  {
+                  "src":  "portfolio/4173.png",
+                  "width":  600,
+                  "height":  849
+              },
+    "links":  [
+                  {
+                      "url":  "https://issuu.com/leesanghyung/docs/next_book_web_1107_page",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/rRRipsl6Bdo"
+                    },
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/a4wH7JUqurQ"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

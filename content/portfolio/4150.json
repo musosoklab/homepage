@@ -1,0 +1,41 @@
+{
+    "id":  4150,
+    "slug":  "yeonhuismall-fleamarket",
+    "title":  "연희스몰동네마켓",
+    "subtitle":  "yeonhui\u0027small fleamarket",
+    "date":  "2016-06-01T00:00:00",
+    "categories":  [
+                       "local"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4150-thumb.jpg",
+                  "width":  655,
+                  "height":  983
+              },
+    "image":  {
+                  "src":  "portfolio/4150.jpg",
+                  "width":  600,
+                  "height":  900
+              },
+    "links":  [
+                  {
+                      "url":  "https://www.facebook.com/yeonhuimarket/",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/Bb2lCF6FMTQ"
+                    },
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/QTYYtB8XTQ8"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

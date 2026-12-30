@@ -1,0 +1,35 @@
+{
+    "id":  4144,
+    "slug":  "the-culture-station-seoul-284-craft-festival-warmth",
+    "title":  "문화역284 공예 페스티벌 온기",
+    "subtitle":  "The Culture Station Seoul 284 Craft Festival : Warmth",
+    "date":  "2014-02-11T00:00:00",
+    "categories":  [
+                       "public-art",
+                       "art-education",
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4144-thumb.jpg",
+                  "width":  655,
+                  "height":  407
+              },
+    "image":  {
+                  "src":  "portfolio/4144.jpg",
+                  "width":  860,
+                  "height":  535
+              },
+    "links":  [
+                  {
+                      "url":  "https://www.seoul284.org/program/view/category/320/state/4/menu/334?idx=128",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

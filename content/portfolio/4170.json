@@ -1,0 +1,33 @@
+{
+    "id":  4170,
+    "slug":  "gongxi-gongxi-2019-how-have-you-been",
+    "title":  "《꽁시꽁시 : 안녕하신가요?》展",
+    "subtitle":  "Gongxi Gongxi 2019 ; How have you been?",
+    "date":  "2019-02-22T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4170-thumb.jpg",
+                  "width":  655,
+                  "height":  436
+              },
+    "image":  {
+                  "src":  "portfolio/4170.jpg",
+                  "width":  600,
+                  "height":  400
+              },
+    "links":  [
+                  {
+                      "url":  "https://neolook.com/archives/20190220d",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

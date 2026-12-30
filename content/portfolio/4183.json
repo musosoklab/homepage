@@ -1,0 +1,30 @@
+{
+    "id":  4183,
+    "slug":  "cargo-bike",
+    "title":  "Cargo Bike",
+    "subtitle":  "",
+    "date":  "2022-05-17T04:50:41",
+    "categories":  [
+                       "object"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4183-thumb.jpg",
+                  "width":  655,
+                  "height":  655
+              },
+    "image":  {
+                  "src":  "portfolio/4183.jpg",
+                  "width":  800,
+                  "height":  800
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

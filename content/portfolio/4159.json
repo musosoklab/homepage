@@ -1,0 +1,33 @@
+{
+    "id":  4159,
+    "slug":  "unattended-death-cleanup",
+    "title":  "특수청소 展",
+    "subtitle":  "unattended death cleanup",
+    "date":  "2018-07-01T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4159-thumb.jpg",
+                  "width":  415,
+                  "height":  586
+              },
+    "image":  {
+                  "src":  "portfolio/4159.jpg",
+                  "width":  415,
+                  "height":  586
+              },
+    "links":  [
+                  {
+                      "url":  "https://musosoklab.com/portfolio/the-doe-s-guide-to-the-voluntary-missing/",
+                      "label":  "자발적 실종 안내서"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

@@ -1,0 +1,32 @@
+{
+    "id":  4585,
+    "slug":  "2024-becoming-a-companion",
+    "title":  "2024 becoming a companion",
+    "subtitle":  "",
+    "date":  "2024-08-29T11:06:17",
+    "categories":  [
+                       "public-art",
+                       "exhibition",
+                       "local"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4585-thumb.jpg",
+                  "width":  655,
+                  "height":  873
+              },
+    "image":  {
+                  "src":  "portfolio/4585.jpg",
+                  "width":  1080,
+                  "height":  1440
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

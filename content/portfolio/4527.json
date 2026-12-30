@@ -1,0 +1,47 @@
+{
+    "id":  4527,
+    "slug":  "a-stand-shade-structure",
+    "title":  "A-Stand Shade Structure",
+    "subtitle":  "",
+    "date":  "2023-07-25T14:41:29",
+    "categories":  [
+                       "object"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4527-thumb.jpg",
+                  "width":  655,
+                  "height":  655
+              },
+    "image":  {
+                  "src":  "portfolio/4527.jpg",
+                  "width":  1440,
+                  "height":  1440
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "images",
+                        "images":  [
+                                       {
+                                           "src":  "portfolio/4527-01.jpg",
+                                           "width":  1612,
+                                           "height":  2149
+                                       }
+                                   ]
+                    },
+                    {
+                        "type":  "images",
+                        "images":  [
+                                       {
+                                           "src":  "portfolio/4527-02.jpeg",
+                                           "width":  1612,
+                                           "height":  2149
+                                       }
+                                   ]
+                    }
+                ]
+}

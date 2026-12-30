@@ -1,0 +1,33 @@
+{
+    "id":  4167,
+    "slug":  "seoul-is-museum-noksapyeongartproject-micro-life-becoming-mushroom",
+    "title":  "서울은 미술관 녹사평역프로젝트 ‘미시적 삶:버섯되기’",
+    "subtitle":  "Seoul Is Museum : noksapyeongartproject \u0027Micro Life: Becoming Mushroom\u0027",
+    "date":  "2019-03-04T00:00:00",
+    "categories":  [
+                       "exhibition"
+                   ],
+    "layout":  "wide",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4167-thumb.jpg",
+                  "width":  655,
+                  "height":  437
+              },
+    "image":  {
+                  "src":  "portfolio/4167-thumb.jpg",
+                  "width":  655,
+                  "height":  437
+              },
+    "links":  [
+                  {
+                      "url":  "https://seoulismuseum.kr/seoul/project.do?vol=3",
+                      "label":  "자세히 보기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

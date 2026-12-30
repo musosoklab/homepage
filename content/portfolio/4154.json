@@ -1,0 +1,33 @@
+{
+    "id":  4154,
+    "slug":  "genyomeproject-2017",
+    "title":  "2017 개념 스터디",
+    "subtitle":  "genyomeproject 2017",
+    "date":  "2017-06-01T00:00:00",
+    "categories":  [
+                       "study"
+                   ],
+    "layout":  "wide",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4154-thumb.jpg",
+                  "width":  655,
+                  "height":  437
+              },
+    "image":  {
+                  "src":  "portfolio/4154.jpg",
+                  "width":  1024,
+                  "height":  683
+              },
+    "links":  [
+                  {
+                      "url":  "https://www.facebook.com/genyomeproject/",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

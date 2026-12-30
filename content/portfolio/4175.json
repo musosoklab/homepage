@@ -1,0 +1,37 @@
+{
+    "id":  4175,
+    "slug":  "2020-seodaemun_n",
+    "title":  "2020 #서대문엔",
+    "subtitle":  "2020 #seodaemun_N",
+    "date":  "2020-05-01T00:00:00",
+    "categories":  [
+                       "local"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4175-thumb.jpeg",
+                  "width":  655,
+                  "height":  437
+              },
+    "image":  {
+                  "src":  "portfolio/4175.jpeg",
+                  "width":  1612,
+                  "height":  1075
+              },
+    "links":  [
+                  {
+                      "url":  "http://localtoseoul.or.kr/outputs-archive/%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%84%9C%EB%8C%80%EB%AC%B8%EC%97%94-%ED%95%B4%EC%8B%9C%ED%83%9C%EA%B7%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/",
+                      "label":  "자세히 보기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://www.youtube.com/watch?v=23inAQZilPs"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

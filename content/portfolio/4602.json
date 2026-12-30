@@ -1,0 +1,31 @@
+{
+    "id":  4602,
+    "slug":  "제9회-울산울주세계산악영화제",
+    "title":  "제9회 울산울주세계산악영화제",
+    "subtitle":  "",
+    "date":  "2024-12-27T16:52:29",
+    "categories":  [
+                       "space-design",
+                       "public-art"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4602-thumb.jpg",
+                  "width":  655,
+                  "height":  468
+              },
+    "image":  {
+                  "src":  "portfolio/4602.jpg",
+                  "width":  1612,
+                  "height":  1152
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

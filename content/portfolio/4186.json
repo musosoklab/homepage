@@ -1,0 +1,38 @@
+{
+    "id":  4186,
+    "slug":  "the-6th-ulju-mountain-film-festival-my-green-mountain",
+    "title":  "제6회 울주세계산악영화제 “늘 푸른 산”",
+    "subtitle":  "The 6th Ulju Mountain Film Festival “My Green Mountain”",
+    "date":  "2021-04-29T00:00:00",
+    "categories":  [
+                       "space-design"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4186-thumb.jpg",
+                  "width":  655,
+                  "height":  436
+              },
+    "image":  {
+                  "src":  "portfolio/4186.jpg",
+                  "width":  1612,
+                  "height":  1072
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://www.youtube.com/watch?v=KEDcKJThZ4s"
+                    },
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/_dRzZ6VOnAQ"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

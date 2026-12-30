@@ -1,0 +1,38 @@
+{
+    "id":  4169,
+    "slug":  "genyomeproject-2019-the-companion-art-action",
+    "title":  "2019 반려예술행동",
+    "subtitle":  "Genyomeproject 2019 : the companion art action",
+    "date":  "2019-06-01T00:00:00",
+    "categories":  [
+                       "study",
+                       "exhibition"
+                   ],
+    "layout":  "text-right",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4169-thumb.jpg",
+                  "width":  655,
+                  "height":  926
+              },
+    "image":  {
+                  "src":  "portfolio/4169.jpg",
+                  "width":  600,
+                  "height":  848
+              },
+    "links":  [
+                  {
+                      "url":  "http://companion-game.com/main.php",
+                      "label":  "반려종 허용 테스트"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/K-oj1pfc9_o"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

@@ -1,0 +1,42 @@
+{
+    "id":  4163,
+    "slug":  "yeonhui-artfair-becoming-a-collector-2",
+    "title":  "연희동 아트페어 2018",
+    "subtitle":  "",
+    "date":  "2018-10-20T00:00:00",
+    "categories":  [
+                       "space-design",
+                       "exhibition"
+                   ],
+    "layout":  "wide",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4163-thumb.jpg",
+                  "width":  655,
+                  "height":  491
+              },
+    "image":  {
+                  "src":  "portfolio/4163.jpg",
+                  "width":  600,
+                  "height":  450
+              },
+    "links":  [
+                  {
+                      "url":  "http://bac.sale/2018/",
+                      "label":  "자세히 읽기"
+                  }
+              ],
+    "gallery":  [
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/ud3xahRWdD0"
+                    },
+                    {
+                        "type":  "video",
+                        "url":  "https://youtu.be/Hyap9FSeiH8"
+                    },
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}

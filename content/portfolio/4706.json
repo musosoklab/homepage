@@ -1,0 +1,33 @@
+{
+    "id":  4706,
+    "slug":  "2026-bac-art-fair-저스피스포커스",
+    "title":  "2026 bac. Art Fair 저스피스포커스",
+    "subtitle":  "",
+    "date":  "2026-12-12T17:27:49",
+    "categories":  [
+                       "space-design",
+                       "public-art",
+                       "art-education",
+                       "exhibition"
+                   ],
+    "layout":  "text-left",
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4706-thumb.jpg",
+                  "width":  655,
+                  "height":  437
+              },
+    "image":  {
+                  "src":  "portfolio/4706.jpg",
+                  "width":  1612,
+                  "height":  1075
+              },
+    "links":  [
+
+              ],
+    "gallery":  [
+                    {
+                        "type":  "drive"
+                    }
+                ]
+}
