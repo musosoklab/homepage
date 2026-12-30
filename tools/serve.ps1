@@ -1,7 +1,7 @@
 # Local preview of docs/ at http://localhost:8080 (this computer only). Stop with Ctrl+C.
 param([int]$Port = 8080)
 $docs = [IO.Path]::GetFullPath((Join-Path (Split-Path $PSScriptRoot -Parent) 'docs'))
-$types = @{ '.html' = 'text/html; charset=utf-8'; '.css' = 'text/css; charset=utf-8'; '.js' = 'text/javascript; charset=utf-8'; '.json' = 'application/json; charset=utf-8'; '.xml' = 'application/xml'; '.txt' = 'text/plain'; '.png' = 'image/png'; '.jpg' = 'image/jpeg'; '.jpeg' = 'image/jpeg'; '.gif' = 'image/gif' }
+$types = @{ '.html' = 'text/html; charset=utf-8'; '.css' = 'text/css; charset=utf-8'; '.js' = 'text/javascript; charset=utf-8'; '.json' = 'application/json; charset=utf-8'; '.xml' = 'application/xml'; '.txt' = 'text/plain'; '.png' = 'image/png'; '.jpg' = 'image/jpeg'; '.jpeg' = 'image/jpeg'; '.gif' = 'image/gif'; '.mp4' = 'video/mp4' }
 $server = New-Object Net.HttpListener
 $server.Prefixes.Add("http://localhost:$Port/")
 $server.Start()
@@ -22,6 +22,19 @@ try {
       $bytes = [IO.File]::ReadAllBytes($file)
       $type = $types[[IO.Path]::GetExtension($file).ToLower()]
       if (!$type) { $type = 'application/octet-stream' }
+      # Videos go out in small parts so that they do not hold up the photos
+      if ($status -eq 200 -and "$($ctx.Request.Headers['Range'])" -match '^bytes=(\d+)-(\d*)') {
+        $from = [long]$Matches[1]
+        if ($from -lt $bytes.Length) {
+          $to = [Math]::Min($bytes.Length - 1, $from + 524287)
+          if ($Matches[2]) { $to = [Math]::Min($to, [long]$Matches[2]) }
+          $ctx.Response.Headers['Content-Range'] = "bytes $from-$to/$($bytes.Length)"
+          $part = New-Object byte[] ($to - $from + 1)
+          [Array]::Copy($bytes, $from, $part, 0, $part.Length)
+          $bytes = $part
+          $status = 206
+        }
+      }
       $ctx.Response.StatusCode = $status
       $ctx.Response.ContentType = $type
       $ctx.Response.Headers['Cache-Control'] = 'no-cache'

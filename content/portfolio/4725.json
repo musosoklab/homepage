@@ -9,13 +9,61 @@
                        "public-art"
                    ],
     "layout":  "text-left",
-    "listed":  false,
-    "thumb":  null,
-    "image":  null,
+    "listed":  true,
+    "thumb":  {
+                  "src":  "portfolio/4725-thumb.jpg",
+                  "width":  655,
+                  "height":  164
+              },
+    "image":  {
+                  "src":  "portfolio/4725.jpg",
+                  "width":  1400,
+                  "height":  350
+              },
     "links":  [
 
               ],
     "gallery":  [
-
+                    {
+                        "type":  "photos",
+                        "images":  [
+                                       {
+                                           "src":  "photos/4725/001.jpg",
+                                           "thumb":  "photos/4725/001-s.jpg",
+                                           "width":  1400,
+                                           "height":  933
+                                       },
+                                       {
+                                           "src":  "photos/4725/002.jpg",
+                                           "thumb":  "photos/4725/002-s.jpg",
+                                           "width":  1400,
+                                           "height":  933
+                                       },
+                                       {
+                                           "src":  "photos/4725/003.jpg",
+                                           "thumb":  "photos/4725/003-s.jpg",
+                                           "width":  1400,
+                                           "height":  933
+                                       },
+                                       {
+                                           "src":  "photos/4725/004.jpg",
+                                           "thumb":  "photos/4725/004-s.jpg",
+                                           "width":  1400,
+                                           "height":  933
+                                       },
+                                       {
+                                           "src":  "photos/4725/005.jpg",
+                                           "thumb":  "photos/4725/005-s.jpg",
+                                           "width":  1400,
+                                           "height":  1050
+                                       },
+                                       {
+                                           "src":  "photos/4725/006.jpg",
+                                           "thumb":  "photos/4725/006-s.jpg",
+                                           "width":  1050,
+                                           "height":  1400
+                                       }
+                                   ]
+                    }
                 ]
 }

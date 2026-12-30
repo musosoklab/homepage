@@ -25,7 +25,39 @@
               ],
     "gallery":  [
                     {
-                        "type":  "drive"
+                        "type":  "photos",
+                        "images":  [
+                                       {
+                                           "src":  "photos/4570/001.jpg",
+                                           "thumb":  "photos/4570/001-s.jpg",
+                                           "width":  1400,
+                                           "height":  1400
+                                       },
+                                       {
+                                           "src":  "photos/4570/002.jpg",
+                                           "thumb":  "photos/4570/002-s.jpg",
+                                           "width":  1400,
+                                           "height":  933
+                                       },
+                                       {
+                                           "src":  "photos/4570/003.jpg",
+                                           "thumb":  "photos/4570/003-s.jpg",
+                                           "width":  1400,
+                                           "height":  933
+                                       },
+                                       {
+                                           "src":  "photos/4570/004.jpg",
+                                           "thumb":  "photos/4570/004-s.jpg",
+                                           "width":  1400,
+                                           "height":  933
+                                       },
+                                       {
+                                           "src":  "photos/4570/005.jpg",
+                                           "thumb":  "photos/4570/005-s.jpg",
+                                           "width":  933,
+                                           "height":  1400
+                                       }
+                                   ]
                     }
                 ]
 }

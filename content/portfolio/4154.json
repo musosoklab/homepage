@@ -27,7 +27,21 @@
               ],
     "gallery":  [
                     {
-                        "type":  "drive"
+                        "type":  "images",
+                        "images":  [
+                                       {
+                                           "src":  "photos/4154/001.jpg",
+                                           "thumb":  "photos/4154/001-s.jpg",
+                                           "width":  1024,
+                                           "height":  683
+                                       },
+                                       {
+                                           "src":  "photos/4154/002.jpg",
+                                           "thumb":  "photos/4154/002-s.jpg",
+                                           "width":  415,
+                                           "height":  415
+                                       }
+                                   ]
                     }
                 ]
 }

@@ -82,25 +82,44 @@
     $('.next', slider).addEventListener('click', function () { go(1); });
   });
 
-  /* Lightbox */
+  /* Lightbox: previous and next with the arrows, the arrow keys or a swipe */
   var zooms = $$('.zoom');
   if (zooms.length && window.HTMLDialogElement) {
     var box = document.createElement('dialog');
     box.className = 'lightbox';
     box.setAttribute('aria-label', '이미지 크게 보기');
-    box.appendChild(document.createElement('img'));
+    box.innerHTML = '<img alt="">' +
+      '<button type="button" class="slider-arrow prev" aria-label="이전 이미지"><svg class="icon" viewBox="0 0 36 24" aria-hidden="true"><path d="M35 12H2M12 2 2 12l10 10"/></svg></button>' +
+      '<button type="button" class="slider-arrow next" aria-label="다음 이미지"><svg class="icon" viewBox="0 0 36 24" aria-hidden="true"><path d="M1 12h33M24 2l10 10-10 10"/></svg></button>' +
+      '<p class="count" aria-live="polite"></p>';
     document.body.appendChild(box);
+    var shown = 0, big = $('img', box), touchX = null;
+    var show = function (n) {
+      shown = (n + zooms.length) % zooms.length;
+      var img = $('img', zooms[shown]);
+      big.src = zooms[shown].dataset.full || img.src;
+      big.alt = img.alt;
+      $('.count', box).textContent = (shown + 1) + ' / ' + zooms.length;
+    };
+    if (zooms.length < 2) $$('.slider-arrow, .count', box).forEach(function (e) { e.hidden = true; });
+    $('.prev', box).addEventListener('click', function (e) { e.stopPropagation(); show(shown - 1); });
+    $('.next', box).addEventListener('click', function (e) { e.stopPropagation(); show(shown + 1); });
     box.addEventListener('click', function () { box.close(); });
-    zooms.forEach(function (z) {
-      z.addEventListener('click', function () {
-        var img = $('img', z);
-        box.firstChild.src = img.src;
-        box.firstChild.alt = img.alt;
-        box.showModal();
-      });
+    box.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') show(shown - 1);
+      if (e.key === 'ArrowRight') show(shown + 1);
+    });
+    box.addEventListener('touchstart', function (e) { touchX = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+    box.addEventListener('touchend', function (e) {
+      if (touchX === null) return;
+      var dx = e.changedTouches[0].clientX - touchX;
+      if (Math.abs(dx) > 50) { e.preventDefault(); show(shown + (dx < 0 ? 1 : -1)); }
+      touchX = null;
+    });
+    zooms.forEach(function (z, n) {
+      z.addEventListener('click', function () { show(n); box.showModal(); });
     });
   }
-
   /* Contact: typed greeting */
   var typed = $('.typed');
   if (typed && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

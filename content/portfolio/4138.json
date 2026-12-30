@@ -28,7 +28,57 @@
               ],
     "gallery":  [
                     {
-                        "type":  "drive"
+                        "type":  "photos",
+                        "images":  [
+                                       {
+                                           "src":  "photos/4138/001.jpg",
+                                           "thumb":  "photos/4138/001-s.jpg",
+                                           "width":  600,
+                                           "height":  450
+                                       },
+                                       {
+                                           "src":  "photos/4138/002.jpg",
+                                           "thumb":  "photos/4138/002-s.jpg",
+                                           "width":  600,
+                                           "height":  450
+                                       },
+                                       {
+                                           "src":  "photos/4138/003.jpg",
+                                           "thumb":  "photos/4138/003-s.jpg",
+                                           "width":  600,
+                                           "height":  450
+                                       },
+                                       {
+                                           "src":  "photos/4138/004.jpg",
+                                           "thumb":  "photos/4138/004-s.jpg",
+                                           "width":  600,
+                                           "height":  399
+                                       },
+                                       {
+                                           "src":  "photos/4138/005.jpg",
+                                           "thumb":  "photos/4138/005-s.jpg",
+                                           "width":  600,
+                                           "height":  399
+                                       },
+                                       {
+                                           "src":  "photos/4138/006.jpg",
+                                           "thumb":  "photos/4138/006-s.jpg",
+                                           "width":  600,
+                                           "height":  399
+                                       },
+                                       {
+                                           "src":  "photos/4138/007.jpg",
+                                           "thumb":  "photos/4138/007-s.jpg",
+                                           "width":  600,
+                                           "height":  399
+                                       },
+                                       {
+                                           "src":  "photos/4138/008.jpg",
+                                           "thumb":  "photos/4138/008-s.jpg",
+                                           "width":  640,
+                                           "height":  480
+                                       }
+                                   ]
                     }
                 ]
 }

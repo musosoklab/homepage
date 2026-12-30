@@ -32,7 +32,21 @@
                         "url":  "https://www.youtube.com/watch?v=tspkHCJ_RKc"
                     },
                     {
-                        "type":  "drive"
+                        "type":  "images",
+                        "images":  [
+                                       {
+                                           "src":  "photos/4177/001.jpg",
+                                           "thumb":  "photos/4177/001-s.jpg",
+                                           "width":  990,
+                                           "height":  1400
+                                       },
+                                       {
+                                           "src":  "photos/4177/002.jpg",
+                                           "thumb":  "photos/4177/002-s.jpg",
+                                           "width":  990,
+                                           "height":  1400
+                                       }
+                                   ]
                     }
                 ]
 }

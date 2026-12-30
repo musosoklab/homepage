@@ -110,6 +110,14 @@ function Get-GalleryHtml($i) {
           $o.Add("<div class=`"slider`">$($slides -join "`n")<button type=`"button`" class=`"slider-arrow prev`" aria-label=`"Previous image`">$arrowL</button><button type=`"button`" class=`"slider-arrow next`" aria-label=`"Next image`">$arrowR</button></div>")
         } else { $slides | ForEach-Object { $o.Add($_) } }
       }
+      # Many photos: rows of equal height, each photo opens large.
+      'photos' {
+        $o.Add("<div class=`"photos`">" + ((@($g.images) | ForEach-Object {
+          $ratio = ([double]$_.width / [double]$_.height).ToString('0.###', [Globalization.CultureInfo]::InvariantCulture)
+          "<button type=`"button`" class=`"zoom`" style=`"--r:$ratio`" data-full=`"{{root}}assets/images/$($_.src)`"><img src=`"{{root}}assets/images/$($_.thumb)`" alt=`"$(ConvertTo-Safe $i.title)`" loading=`"lazy`"></button>"
+        }) -join "`n") + '</div>')
+      }
+      'file' { $o.Add("<video class=`"video`" controls muted playsinline preload=`"metadata`" src=`"{{root}}assets/images/$($g.src)`"></video>") }
       # The photos of this gallery are still in Google Drive: show the cover image until they are added.
       'drive' { if ($i.image) { $o.Add("<button type=`"button`" class=`"zoom`">$(Get-ImageTag $i.image $i.title $false)</button>") } }
     }

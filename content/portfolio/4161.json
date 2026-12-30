@@ -31,7 +31,21 @@
                         "url":  "https://youtu.be/SPriMNAalnk"
                     },
                     {
-                        "type":  "drive"
+                        "type":  "images",
+                        "images":  [
+                                       {
+                                           "src":  "photos/4161/001.jpg",
+                                           "thumb":  "photos/4161/001-s.jpg",
+                                           "width":  1004,
+                                           "height":  1400
+                                       },
+                                       {
+                                           "src":  "photos/4161/002.jpg",
+                                           "thumb":  "photos/4161/002-s.jpg",
+                                           "width":  860,
+                                           "height":  1186
+                                       }
+                                   ]
                     }
                 ]
 }
