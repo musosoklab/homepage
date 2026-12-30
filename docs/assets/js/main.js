@@ -1,6 +1,7 @@
 (function () {
   'use strict';
   var root = document.body.dataset.root || '';
+  var en = document.documentElement.lang === 'en';
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
@@ -9,7 +10,7 @@
   function setMenu(open) {
     document.documentElement.classList.toggle('menu-open', open);
     toggle.setAttribute('aria-expanded', open);
-    toggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    toggle.setAttribute('aria-label', open ? (en ? 'Close menu' : '메뉴 닫기') : (en ? 'Open menu' : '메뉴 열기'));
   }
   toggle.addEventListener('click', function () {
     setMenu(!document.documentElement.classList.contains('menu-open'));
@@ -79,10 +80,10 @@
   if (zooms.length && window.HTMLDialogElement) {
     var box = document.createElement('dialog');
     box.className = 'lightbox';
-    box.setAttribute('aria-label', '이미지 크게 보기');
+    box.setAttribute('aria-label', en ? 'Large image' : '이미지 크게 보기');
     box.innerHTML = '<img alt="">' +
-      '<button type="button" class="slider-arrow prev" aria-label="이전 이미지"><svg class="icon" viewBox="0 0 36 24" aria-hidden="true"><path d="M35 12H2M12 2 2 12l10 10"/></svg></button>' +
-      '<button type="button" class="slider-arrow next" aria-label="다음 이미지"><svg class="icon" viewBox="0 0 36 24" aria-hidden="true"><path d="M1 12h33M24 2l10 10-10 10"/></svg></button>' +
+      '<button type="button" class="slider-arrow prev" aria-label="' + (en ? 'Previous image' : '이전 이미지') + '"><svg class="icon" viewBox="0 0 36 24" aria-hidden="true"><path d="M35 12H2M12 2 2 12l10 10"/></svg></button>' +
+      '<button type="button" class="slider-arrow next" aria-label="' + (en ? 'Next image' : '다음 이미지') + '"><svg class="icon" viewBox="0 0 36 24" aria-hidden="true"><path d="M1 12h33M24 2l10 10-10 10"/></svg></button>' +
       '<p class="count" aria-live="polite"></p>';
     document.body.appendChild(box);
     var shown = 0, big = $('img', box), touchX = null;
@@ -139,9 +140,9 @@
     var query = (new URLSearchParams(location.search).get('s') || '').trim();
     var title = $('#search-title'), count = $('#search-count');
     if (!query) {
-      count.textContent = '검색어를 입력해 주세요.';
+      count.textContent = en ? 'Please enter a search word.' : '검색어를 입력해 주세요.';
     } else {
-      fetch(root + 'assets/search-index.json').then(function (r) {
+      fetch(root + (en ? 'assets/search-index-en.json' : 'assets/search-index.json')).then(function (r) {
         if (!r.ok) throw new Error(r.status);
         return r.json();
       }).then(function (index) {
@@ -150,8 +151,8 @@
           var text = (item.title + ' ' + item.text).toLowerCase();
           return words.every(function (word) { return text.indexOf(word) >= 0; });
         });
-        title.textContent = found.length + ' results for “' + query + '”';
-        count.textContent = 'We have found ' + found.length + ' results with the word you searched.';
+        title.textContent = en ? found.length + ' results for “' + query + '”' : '“' + query + '” 검색 결과 ' + found.length + '건';
+        count.textContent = found.length ? '' : (en ? 'Please try another word.' : '다른 검색어로 찾아 보세요.');
         found.forEach(function (item) {
           var row = document.createElement('article'), text = document.createElement('div');
           var h = document.createElement('h2'), a = document.createElement('a'), more = document.createElement('a');
@@ -167,7 +168,7 @@
           a.href = more.href = root + item.url;
           a.textContent = item.title;
           more.className = 'continue';
-          more.textContent = 'Continue →';
+          more.textContent = en ? 'Continue →' : '더 보기 →';
           h.appendChild(a);
           text.appendChild(h);
           text.appendChild(more);
@@ -175,7 +176,7 @@
           results.appendChild(row);
         });
       }).catch(function () {
-        count.textContent = '검색 정보를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.';
+        count.textContent = en ? 'The search could not be loaded. Please try again later.' : '검색 정보를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.';
       });
     }
   }
