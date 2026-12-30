@@ -106,7 +106,7 @@ $tiles = ($listed | ForEach-Object {
     $ratio = ([double]$_.thumb.width / [double]$_.thumb.height).ToString('0.###', [Globalization.CultureInfo]::InvariantCulture)
     "<a class=`"tile`" style=`"--r:$ratio`" href=`"{{home}}portfolio/$([uri]::EscapeDataString($_.slug))/`">$(Get-ImageTag $_.thumb '' $true)<span>$(ConvertTo-Safe (Get-Title $_))</span></a>"
   }) -join "`n"
-Write-Page '' '' (Read-Text 'templates/home.html').Replace('{{intro}}', (ConvertTo-Safe $t.description)).Replace('{{tiles}}', $tiles) ''
+Write-Page '' '' (Read-Text 'templates/home.html').Replace('{{tiles}}', $tiles) ''
 function Get-ListHtml($term) {
   $o = New-Object Collections.Generic.List[string]
   $o.Add("<h1 hidden>{{t.portfolio}}</h1>`n<div class=`"full index`">`n<div class=`"index-side`"><nav class=`"filter`" aria-label=`"{{t.categories}}`"><ul>")

@@ -54,12 +54,12 @@ button { padding: 0; border: 0; background: none; cursor: pointer; }
 .typed-title { margin-bottom: 36px; font-size: 26px; line-height: 1.3; }
 .cursor { color: #888; }
 
-/* Home: small photos of equal height */
+/* Home: rows of equal height that reach both edges, like the header */
 .full { width: 100%; padding: 0 20px; }
-.intro { max-width: 940px; margin: 15px 0 45px; color: #212121; font-size: 20px; line-height: 1.5; word-break: keep-all; }
-.tiles { --h: min(27.5vw, 150px); display: flex; flex-wrap: wrap; align-items: flex-start; gap: 30px 15px; padding-bottom: 90px; }
-.tile { width: max(var(--h) * var(--r), 120px); max-width: 100%; color: #212121; font-size: 14px; line-height: 20px; word-break: keep-all; overflow-wrap: anywhere; }
-.tile img { width: auto; max-width: 100%; height: var(--h); margin-bottom: 8px; background: #eee; object-fit: cover; }
+.tiles { --h: min(27.5vw, 150px); display: flex; flex-wrap: wrap; align-items: flex-start; gap: 30px 15px; padding-top: 10px; padding-bottom: 90px; }
+.tiles::after { content: ""; flex: 1000000 0 0; }
+.tile { flex: var(--r) 1 calc(var(--h) * var(--r)); min-width: 0; max-width: 100%; color: #212121; font-size: 14px; line-height: 20px; word-break: keep-all; overflow-wrap: anywhere; }
+.tile img { width: 100%; height: auto; aspect-ratio: var(--r); margin-bottom: 8px; background: #eee; object-fit: cover; }
 .tile:hover span, .tile:focus-visible span { text-decoration: underline; text-underline-offset: 4px; }
 
 /* Portfolio list by year */
@@ -151,7 +151,6 @@ button { padding: 0; border: 0; background: none; cursor: pointer; }
   .container { max-width: 750px; padding-left: 15px; padding-right: 15px; }
   .wrapper, .site-footer { margin: 24px; }
   .full { padding: 0 30px; }
-  .intro { font-size: 26px; }
   .tiles { --h: 170px; gap: 44px 48px; }
   .result { gap: 45px; }
   .result-thumb { width: 108px; height: 108px; }
