@@ -19,7 +19,7 @@ button { padding: 0; border: 0; background: none; cursor: pointer; }
 /* Header */
 .site-header { padding: 25px 0; }
 .header-row { display: flex; align-items: center; }
-.logo { margin-right: auto; }
+.logo { margin: 0 auto 0 -13px; }
 .header-search { display: none; }
 .menu-toggle { position: relative; z-index: 30; width: 24px; height: 28px; }
 .menu-toggle span { position: absolute; left: 0; width: 100%; height: 2px; background: #000; transition: transform .25s, opacity .25s; }
@@ -51,22 +51,28 @@ button { padding: 0; border: 0; background: none; cursor: pointer; }
 .typed-title { margin-bottom: 36px; font-size: 26px; line-height: 1.3; }
 .cursor { color: #888; }
 
-/* Portfolio list */
-.filter { padding-top: 20px; padding-bottom: 35px; }
-.filter ul { display: flex; flex-wrap: wrap; gap: 10px 14px; }
-.filter a { display: block; padding-bottom: 1px; border-bottom: 1px solid transparent; color: #444; font-size: 16px; line-height: 25.6px; }
-.filter a:hover, .filter a.active { border-color: #333; color: #333; }
-.grid { position: relative; display: grid; gap: 15px; }
-.grid-item { position: relative; }
-.grid.masonry { display: block; }
-.grid.masonry .grid-item { position: absolute; top: 0; left: 0; transition: transform .45s, opacity .3s; }
-.grid-item img { width: 100%; background: #eee; }
-.grid-item .overlay { position: absolute; inset: 15px; display: flex; align-items: flex-end; padding: 40px; background: rgba(51, 51, 51, .9); color: #fff; font-size: 22px; font-weight: 500; line-height: 1.1; opacity: 0; transition: opacity .3s; text-transform: capitalize; }
-.grid-item .overlay span { transform: translateY(15px); transition: transform .3s; }
-.grid-item a:hover .overlay, .grid-item a:focus-visible .overlay { opacity: 1; }
-.grid-item a:hover .overlay span, .grid-item a:focus-visible .overlay span { transform: none; }
-.portfolio-list { padding-bottom: 80px; }
+/* Home: small photos of equal height */
+.full { width: 100%; padding: 0 20px; }
+.intro { max-width: 940px; margin: 15px 0 45px; color: #212121; font-size: 20px; line-height: 1.5; word-break: keep-all; }
+.tiles { --h: 150px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 36px 28px; padding-bottom: 90px; }
+.tile { width: max(var(--h) * var(--r), 120px); max-width: 100%; color: #212121; font-size: 14px; line-height: 20px; word-break: keep-all; overflow-wrap: anywhere; }
+.tile img { width: auto; max-width: 100%; height: var(--h); margin-bottom: 8px; background: #eee; object-fit: cover; }
+.tile:hover span, .tile:focus-visible span { text-decoration: underline; text-underline-offset: 4px; }
 
+/* Portfolio list by year */
+.index { padding-bottom: 90px; }
+.filter { padding: 15px 0 35px; }
+.filter ul { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.filter a { color: #444; font-size: 16px; line-height: 25.6px; }
+.filter a:hover { color: #000; text-decoration: underline; text-underline-offset: 4px; }
+.filter a.active { color: #000; text-decoration: underline; text-underline-offset: 4px; }
+.preview { display: none; }
+.years section { margin-bottom: 35px; border-top: 2px solid #212121; }
+.years h2 { padding: 10px 0; font-size: 22px; }
+.years a { display: flex; align-items: center; gap: 14px; padding: 6px 0; color: #212121; font-size: 16px; line-height: 22px; word-break: keep-all; }
+.years a img { flex: none; width: 56px; height: 56px; background: #eee; object-fit: cover; }
+.years .name { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.years .cats { display: none; }
 /* Portfolio item */
 .project { padding-top: 10px; }
 .project h1 { font-size: 26px; }
@@ -141,8 +147,9 @@ button { padding: 0; border: 0; background: none; cursor: pointer; }
 @media (min-width: 768px) {
   .container { max-width: 750px; }
   .wrapper, .site-footer { margin: 24px; }
-  .grid { grid-template-columns: repeat(2, 1fr); gap: 30px; }
-  .filter ul { gap: 10px 24px; }
+  .full { padding: 0 30px; }
+  .intro { font-size: 26px; }
+  .tiles { --h: 170px; gap: 44px 48px; }
   .result { gap: 45px; }
   .result-thumb { width: 108px; height: 108px; }
 }
@@ -151,13 +158,13 @@ button { padding: 0; border: 0; background: none; cursor: pointer; }
   .container { max-width: 970px; }
   .wrapper { min-height: calc(100vh - 48px); }
   .site-footer { position: sticky; bottom: 24px; z-index: 0; }
-  .site-header { padding: 50px 0; }
+  .site-header { padding: 30px 0 45px; }
   .block-first { padding-top: 60px; }
-  .menu-toggle { margin-left: 30px; }
+  .menu-toggle { display: none; }
 
-  .site-nav { margin-right: 40px; }
-  .site-nav ul { display: flex; gap: 29px; }
-  .site-nav a { padding-bottom: 1px; border-bottom: 1px solid transparent; font-size: 16px; line-height: 25.6px; }
+  .site-nav { visibility: visible; margin-right: 30px; opacity: 1; }
+  .site-nav ul { display: flex; gap: 26px; }
+  .site-nav a { padding-bottom: 1px; border-bottom: 2px solid transparent; font-size: 22px; line-height: 30px; }
   .site-nav a:hover, .site-nav a[aria-current] { border-color: #333; }
   .nav-search { display: none; }
 
@@ -166,9 +173,17 @@ button { padding: 0; border: 0; background: none; cursor: pointer; }
   .header-search:focus-within input, .header-search.open input { width: 180px; margin-right: 12px; border-color: #333; opacity: 1; outline: 0; }
   .header-search svg { display: block; fill: none; stroke: #333; stroke-width: 1.7; }
 
-  .filter { padding-top: 0; padding-bottom: 44px; }
-  .filter ul { justify-content: flex-end; }
-  .grid { grid-template-columns: repeat(3, 1fr); }
+  .index { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); column-gap: 50px; }
+  .index-side { position: sticky; top: 30px; align-self: start; }
+  .filter { padding: 0 0 30px; }
+  .filter ul { display: block; }
+  .preview { display: block; width: auto; max-width: min(100%, 320px); max-height: calc(100vh - 340px); }
+  .years section { display: grid; grid-template-columns: 110px minmax(0, 1fr); margin-bottom: 25px; }
+  .years h2 { padding: 7px 0; line-height: 24px; }
+  .years a { padding: 7px 0; line-height: 24px; }
+  .years a:hover .name, .years a:focus-visible .name { text-decoration: underline; text-underline-offset: 4px; }
+  .years a img { display: none; }
+  .years .cats { display: block; flex: none; font-size: 14px; }
 
   .project { padding-top: 30px; }
   .project h1 { margin-top: 15px; }
@@ -184,7 +199,6 @@ button { padding: 0; border: 0; background: none; cursor: pointer; }
 
 @media (min-width: 1200px) {
   .container { max-width: 1170px; }
-  .filter ul { justify-content: flex-start; }
 }
 
 @media (prefers-reduced-motion: reduce) {

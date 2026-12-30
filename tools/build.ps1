@@ -52,6 +52,12 @@ $items = @(Get-ChildItem (Join-Path $root 'content/portfolio') -Filter *.json | 
 $dupes = @($items | Group-Object slug | Where-Object { $_.Count -gt 1 })
 if ($dupes) { throw "Duplicate slug: $($dupes[0].Name)" }
 
+# Year of the work: "year" in the JSON file, else the year in the title, else the posting date
+foreach ($i in $items) {
+  $y = if ($i.year) { [int]$i.year } elseif ($i.title -match '(?<!\d)20\d\d(?!\d)') { [int]$Matches[0] } else { ([datetime]$i.date).Year }
+  $i | Add-Member year $y -Force
+}
+
 # --- Remove pages of the previous build (generated folders only) ---
 foreach ($dir in 'portfolio', 'portfolio-category') {
   $full = Join-Path $docs $dir
@@ -59,7 +65,7 @@ foreach ($dir in 'portfolio', 'portfolio-category') {
 }
 
 # --- Plain pages ---
-Write-Page '' '' (Read-Text 'templates/about.html') 'about'
+Write-Page 'about/' 'About us' (Read-Text 'templates/about.html') 'about'
 Write-Page 'contact/' 'Contact' (Read-Text 'templates/contact.html') 'contact'
 Write-Page 'search/' 'Search' (Read-Text 'templates/search.html') ''
 $insta = ($site.instagram | ForEach-Object {
@@ -68,23 +74,34 @@ $insta = ($site.instagram | ForEach-Object {
 Write-Page 'now/' 'Now' (Read-Text 'templates/now.html').Replace('{{instagram}}', $insta) 'now'
 
 # --- Portfolio list and category pages ---
-$listed = @($items | Where-Object { $_.thumb })
+$listed = @($items | Where-Object { $_.thumb } | Sort-Object { $_.year }, { [datetime]$_.date }, { [int]$_.id } -Descending)
+$tiles = ($listed | ForEach-Object {
+    $ratio = ([double]$_.thumb.width / [double]$_.thumb.height).ToString('0.###', [Globalization.CultureInfo]::InvariantCulture)
+    "<a class=`"tile`" style=`"--r:$ratio`" href=`"{{root}}portfolio/$([uri]::EscapeDataString($_.slug))/`">$(Get-ImageTag $_.thumb '' $true)<span>$(ConvertTo-Safe $_.title)</span></a>"
+  }) -join "`n"
+Write-Page '' '' (Read-Text 'templates/home.html').Replace('{{intro}}', (ConvertTo-Safe $site.description)).Replace('{{tiles}}', $tiles) ''
 function Get-ListHtml($term) {
   $o = New-Object Collections.Generic.List[string]
-  $o.Add("<h1 hidden>Portfolio</h1>`n<nav class=`"container filter`" aria-label=`"Portfolio categories`"><ul>")
+  $o.Add("<h1 hidden>Portfolio</h1>`n<div class=`"full index`">`n<div class=`"index-side`"><nav class=`"filter`" aria-label=`"Portfolio categories`"><ul>")
   $on = if ($term) { '' } else { ' class="active" aria-current="true"' }
   $o.Add("<li><a href=`"{{root}}portfolio/`" data-term=`"*`"$on>All</a></li>")
   foreach ($c in $site.categories) {
     $on = if ($c.slug -eq $term) { ' class="active" aria-current="true"' } else { '' }
     $o.Add("<li><a href=`"{{root}}portfolio-category/$($c.slug)/`" data-term=`"$($c.slug)`"$on>$(ConvertTo-Safe $c.name)</a></li>")
   }
-  $o.Add("</ul></nav>`n<div class=`"container portfolio-list`"><div class=`"grid`">")
-  $n = 0
-  foreach ($i in $listed) {
-    $hide = if ($term -and $i.categories -notcontains $term) { ' hidden' } else { $n++; '' }
-    $o.Add("<article class=`"grid-item`" data-terms=`"$($i.categories -join ' ')`"$hide><a href=`"{{root}}portfolio/$([uri]::EscapeDataString($i.slug))/`">$(Get-ImageTag $i.thumb '' ($n -gt 6 -or $hide))<span class=`"overlay`"><span>$(ConvertTo-Safe $i.title)</span></span></a></article>")
+  $o.Add("</ul></nav><img class=`"preview`" alt=`"`" hidden></div>`n<div class=`"years`">")
+  foreach ($g in ($listed | Group-Object year | Sort-Object { [int]$_.Name } -Descending)) {
+    $rows = @($g.Group | ForEach-Object {
+        $hide = if ($term -and $_.categories -notcontains $term) { ' hidden' } else { '' }
+        # Only the Korean part of the category names
+        $cats = $_.categories
+        $names = @($site.categories | Where-Object { $cats -contains $_.slug } | ForEach-Object { ($_.name -replace '[A-Za-z].*$', '').Trim() }) -join ', '
+        "<li data-terms=`"$($cats -join ' ')`"$hide><a href=`"{{root}}portfolio/$([uri]::EscapeDataString($_.slug))/`">$(Get-ImageTag $_.thumb '' $true)<span class=`"name`">$(ConvertTo-Safe $_.title)</span><span class=`"cats`">$(ConvertTo-Safe $names)</span></a></li>"
+      })
+    $hide = if (@($rows | Where-Object { $_ -notmatch '" hidden><a' }).Count) { '' } else { ' hidden' }
+    $o.Add("<section$hide><h2>$($g.Name)</h2><ul>`n$($rows -join "`n")`n</ul></section>")
   }
-  $o.Add('</div></div>')
+  $o.Add("</div>`n</div>")
   $o -join "`n"
 }
 Write-Page 'portfolio/' 'Portfolio' (Get-ListHtml '') 'portfolio'

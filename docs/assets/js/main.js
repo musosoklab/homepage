@@ -27,32 +27,10 @@
     }
   });
 
-  /* Portfolio grid: masonry layout and category filter */
-  var grid = $('.grid');
-  if (grid) {
-    var items = $$('.grid-item', grid);
-    var layout = function () {
-      var width = grid.clientWidth;
-      var gap = window.innerWidth >= 768 ? 30 : 15;
-      var count = window.innerWidth >= 992 ? 3 : window.innerWidth >= 768 ? 2 : 1;
-      var col = (width - gap * (count - 1)) / count;
-      var heights = [];
-      for (var i = 0; i < count; i++) heights.push(0);
-      items.forEach(function (item) {
-        if (item.hidden) return;
-        var img = $('img', item);
-        var n = heights.indexOf(Math.min.apply(null, heights));
-        item.style.width = col + 'px';
-        item.style.transform = 'translate(' + n * (col + gap) + 'px,' + heights[n] + 'px)';
-        heights[n] += col * img.getAttribute('height') / img.getAttribute('width') + gap;
-      });
-      grid.style.height = Math.max.apply(null, heights) - gap + 'px';
-    };
-    grid.classList.add('masonry');
-    layout();
-    window.addEventListener('resize', layout);
-    window.addEventListener('load', layout);
-    var links = $$('.filter a');
+  /* Portfolio list: category filter and photo of the row under the mouse */
+  var index = $('.index');
+  if (index) {
+    var links = $$('.filter a', index), preview = $('.preview', index);
     links.forEach(function (link) {
       link.addEventListener('click', function (e) {
         if (e.ctrlKey || e.metaKey || e.shiftKey) return;
@@ -62,14 +40,28 @@
           l.classList.toggle('active', l === link);
           if (l === link) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current');
         });
-        items.forEach(function (item) {
-          item.hidden = term !== '*' && item.dataset.terms.split(' ').indexOf(term) < 0;
+        $$('.years section', index).forEach(function (section) {
+          var rows = $$('li', section);
+          rows.forEach(function (row) {
+            row.hidden = term !== '*' && row.dataset.terms.split(' ').indexOf(term) < 0;
+          });
+          section.hidden = rows.every(function (row) { return row.hidden; });
         });
-        layout();
+        preview.hidden = true;
       });
     });
+    $$('.years a', index).forEach(function (a) {
+      var show = function () {
+        var img = $('img', a);
+        preview.width = img.getAttribute('width');
+        preview.height = img.getAttribute('height');
+        preview.src = img.src;
+        preview.hidden = false;
+      };
+      a.addEventListener('mouseenter', show);
+      a.addEventListener('focus', show);
+    });
   }
-
   /* Image slider */
   $$('.slider').forEach(function (slider) {
     var slides = $$('.zoom', slider), at = 0;
